@@ -1,0 +1,8 @@
+﻿onnx
+skl2onnx
+scikit-learn
+lightgbm
+pandas
+numpy
+joblib
+streamlit
